@@ -1,0 +1,513 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f9eaea;
+}
+
+/* Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: #fff;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: pink;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: pink;
+}
+
+.icons span {
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 8%;
+}
+
+.content {
+    max-width: 50%;
+}
+
+.content h1 {
+    font-size: 50px;
+    color: #333;
+}
+
+.content h3 {
+    color: #e68a9e;
+    margin: 10px 0;
+}
+
+.content p {
+    margin: 15px 0;
+    color: #666;
+}
+
+button {
+    padding: 10px 25px;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: pink;
+    color: black;
+}
+
+.image img {
+    width: 400px;
+    border-radius: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .content {
+        max-width: 100%;
+    }
+
+    .image img {
+        width: 100%;
+        margin-top: 20px;
+    }
+}
+.section {
+    padding: 60px 8%;
+    text-align: center;
+    background: #fff;
+    margin-top: 20px;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.section p {
+    color: #555;
+    max-width: 600px;
+    margin: auto;
+}
+
+.contact {
+    background: #fce4ec;
+}
+.products {
+    padding: 50px 8%;
+    text-align: center;
+    background: #fff;
+}
+
+.products h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.product-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.product-card {
+    width: 220px;
+    background: #fce4ec;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product-card h3 {
+    margin: 10px 0;
+}
+
+.product-card p {
+    color: #333;
+    font-weight: bold;
+}
+
+.product-card button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.product-card button:hover {
+    background: pink;
+    color: black;
+}
+.review {
+    padding: 50px 8%;
+    text-align: center;
+    background: #fff;
+}
+
+.review h2 {
+    margin-bottom: 20px;
+}
+
+#review-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.review-card {
+    background: #fce4ec;
+    padding: 15px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+.review-card h3 {
+    margin-bottom: 10px;
+}
+
+.review-form {
+    margin-top: 30px;
+}
+
+.review-form input,
+.review-form textarea {
+    width: 300px;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.review-form button {
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.review-form button:hover {
+    background: pink;
+    color: black;
+}
+.contact {
+    padding: 50px 8%;
+    text-align: center;
+    background: #fce4ec;
+}
+
+.contact h2 {
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+.contact-form {
+    margin-top: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 300px;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact-form button {
+    padding: 10px 20px;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: pink;
+    color: black;
+}
+.review {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+/* FLEXBOX for alignment */
+.review-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+/* Review cards */
+.review-card {
+    background: #f8d7da;
+    padding: 20px;
+    width: 280px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Form alignment */
+.review-form {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.review-form input,
+.review-form textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 250px;
+}
+
+.review-form textarea {
+    height: 40px;
+}
+
+/* Button */
+.review-form button {
+    padding: 10px 20px;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.review-form button:hover {
+    background: pink;
+    color: black;
+}
+.review-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.review-form input,
+.review-form textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 250px;
+}
+
+.review-form textarea {
+    height: 40px;
+}
+
+.review-form button {
+    padding: 10px 20px;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.review-form button:hover {
+    background: pink;
+    color: black;
+}
+.contact {
+    text-align: center;
+    padding: 40px;
+    background: #e8d2d5;
+}
+
+.contact-info {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+/* FORM LAYOUT FIX */
+.contact-form {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; /* makes it responsive */
+}
+
+/* INPUT STYLING */
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 250px;
+    font-size: 14px;
+}
+
+/* TEXTAREA SIZE */
+.contact-form textarea {
+    width: 300px;
+    height: 45px;
+    resize: none;
+}
+
+/* BUTTON STYLE */
+.contact-form button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    background: black;
+    color: white;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #333;
+}
+.contact-form input,
+.contact-form textarea {
+    flex: 1;
+    max-width: 250px;
+}
+.icons span {
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+.panel {
+    position: fixed;
+    top: 70px;
+    right: -300px;
+    width: 250px;
+    background: white;
+    padding: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+    z-index: 1000;
+}
+
+.panel.active {
+    right: 10px;
+}
+
+.panel ul {
+    list-style: none;
+    padding: 0;
+}
+
+.panel li {
+    margin: 5px 0;
+}
+/* NAVBAR LAYOUT */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: white;
+}
+
+/* NAV LINKS CENTER */
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+/* RIGHT ICONS */
+.nav-icons {
+    display: flex;
+    gap: 15px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* COUNTER STYLE */
+.nav-icons span span {
+    font-size: 12px;
+    color: red;
+    margin-left: 3px;
+}
+/* NAVBAR LAYOUT */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: white;
+}
+
+/* NAV LINKS CENTER */
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+/* RIGHT ICONS */
+.nav-icons {
+    display: flex;
+    gap: 15px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* COUNTER STYLE */
+.nav-icons span span {
+    font-size: 12px;
+    color: red;
+    margin-left: 3px;
+}
